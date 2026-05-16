@@ -1,0 +1,49 @@
+# ======================
+# Python / Django
+# ======================
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pkl
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtualenvs
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files (keep examples committed)
+.env
+.env.*
+!.env.example
+
+# Django
+db.sqlite3
+staticfiles/
+
+# ======================
+# Node / Frontend
+# ======================
+node_modules/
+dist/
+dist-ssr/
+
+# ======================
+# Project artifacts / local data
+# ======================
+backend/storage/
+dump-ahace-*.sql
+
+# ======================
+# OS / Editors
+# ======================
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
