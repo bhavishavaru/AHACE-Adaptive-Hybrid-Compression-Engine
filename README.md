@@ -2,6 +2,8 @@
 
 Lossless file compression web app (**Django API + React/Vite UI**) that creates portable `.ahac` archives (metadata + SHA256 proof), supports **verify/decompress**, and logs **run history** to **MySQL**.
 
+After compressing, the file size is reduced **when possible** (lossless compression can't shrink every file). You can always **decompress/verify** later and get the **original file back exactly** (size + SHA256 checks).
+
 ## Features
 
 - Objectives: `speed` / `ratio` / `balanced`
@@ -68,4 +70,3 @@ Open `http://localhost:5173`.
 - `POST /api/v1/decompress-download` (returns original bytes as download)
 - `POST /api/v1/decompress-download/<run_id>` (decompress from stored run)
 - `GET /api/v1/runs` and `GET /api/v1/runs/<run_id>/events`
-
